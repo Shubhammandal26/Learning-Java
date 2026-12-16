@@ -15,6 +15,8 @@ public class HashMapExample {
 		map.put("TN", "CH");
 		map.put("JHK", "RNC");
 		
+//		Convert the map to set of Entries(Map --> Set --> apply Iterator)
+		
 		Set<Entry<String, String>> set = map.entrySet();
 		
 		Iterator<Entry<String, String>> itr = set.iterator();
